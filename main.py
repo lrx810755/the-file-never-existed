@@ -1,4 +1,7 @@
-"""Write the hire-me line this entry is built around."""
+"""Write the hire-me line this entry is built around.
+
+The pitch is 191 characters, inside the 200-character limit.
+"""
 
 import os
 from pathlib import Path
